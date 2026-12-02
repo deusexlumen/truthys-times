@@ -264,3 +264,8 @@ body {
 .issue-messwert { border-left: 3px solid #48C9B0; }
 .archetype-messwert { background: rgba(72, 201, 176, 0.15); color: #48C9B0; border: 1px solid #48C9B0; }
 .issue-messwert .impulse-title { text-shadow: 0 0 20px rgba(72, 201, 176, 0.5); }
+
+/* Archetyp #20261202 — Das Pendel (Bronze — die erste volle Schwingung) */
+.issue-pendel { border-left: 3px solid #B9770E; }
+.archetype-pendel { background: rgba(185, 119, 14, 0.15); color: #B9770E; border: 1px solid #B9770E; }
+.issue-pendel .impulse-title { text-shadow: 0 0 20px rgba(185, 119, 14, 0.5); }
