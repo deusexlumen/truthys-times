@@ -269,3 +269,8 @@ body {
 .issue-pendel { border-left: 3px solid #B9770E; }
 .archetype-pendel { background: rgba(185, 119, 14, 0.15); color: #B9770E; border: 1px solid #B9770E; }
 .issue-pendel .impulse-title { text-shadow: 0 0 20px rgba(185, 119, 14, 0.5); }
+
+/* Archetyp #20261204 — Die Überwindung (Helles Gold — die Decke fällt) */
+.issue-ueberwindung { border-left: 3px solid #F39C12; }
+.archetype-ueberwindung { background: rgba(243, 156, 18, 0.15); color: #F39C12; border: 1px solid #F39C12; }
+.issue-ueberwindung .impulse-title { text-shadow: 0 0 20px rgba(243, 156, 18, 0.5); }
